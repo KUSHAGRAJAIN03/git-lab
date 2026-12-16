@@ -1,0 +1,7 @@
+mkdir exp4
+cd exp4
+git clone https://github.com/YOUR-USERNAME/Git-Lab.git
+cd Git-Lab
+ls
+git status
+cd ../..
