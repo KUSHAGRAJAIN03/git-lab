@@ -1,0 +1,18 @@
+mkdir exp5
+cd exp5
+git clone https://github.com/YOUR-USERNAME/exp5.git
+cd exp5
+ls
+git config user.name "Your Name"
+git config user.email "you@example.com"
+git branch b1
+git switch b1
+echo "branch b1 file" > f2.txt
+git add .
+git commit -m "Add f2.txt"
+git fetch origin
+git log --oneline --graph --all
+git rebase origin/main
+git log --oneline --graph --all
+ls
+cd ../..
