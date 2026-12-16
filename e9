@@ -13,3 +13,4 @@ echo "Line 3: footer" >> app.txt
 git add .
 git commit -m "Add footer"
 git log --oneline
+git show -s COMMIT-ID
