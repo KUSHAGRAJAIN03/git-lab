@@ -1,0 +1,23 @@
+mkdir exp7
+cd exp7
+git init -b master
+git config user.name "Your Name"
+git config user.email "you@example.com"
+echo "Line 1: Initial release content" > app.txt
+git add .
+git commit -m "Initial commit"
+git tag v1.0
+git tag
+git log --oneline --decorate
+echo "Line 2: New feature added" >> app.txt
+git add .
+git commit -m "Add new feature"
+git log --oneline --decorate
+git checkout v1.0
+cat app.txt
+git checkout master
+echo "Line 3: Feature 3 added" >> app.txt
+git add .
+git commit -m "Feature 3 added"
+git log --oneline --decorate
+cd ..
