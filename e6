@@ -1,0 +1,26 @@
+mkdir exp6
+cd exp6
+git init --bare remote.git
+git clone remote.git local
+cd local
+git config user.email "you@example.com"
+git config user.name "Your Name"
+git branch -M master
+echo "Line 1: Welcome to our website" > site.txt
+git add .
+git commit -m "Initial commit"
+git push -u origin master
+git checkout -b feature-branch
+echo "Line 2: Added login page" >> site.txt
+git add .
+git commit -m "Add login page (feature-branch)"
+git push origin feature-branch
+git checkout master
+echo "Line 3: Updated homepage text" >> homepage.txt
+git add .
+git commit -m "Update homepage (master)"
+git push origin master
+git merge feature-branch -m "Merge feature-branch: add login page functionality"
+git push origin master
+git log --oneline --graph --all
+cd ../..
