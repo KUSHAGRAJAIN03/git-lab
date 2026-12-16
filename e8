@@ -1,0 +1,26 @@
+mkdir exp8
+cd exp8
+git init -b master
+git config user.email "you@example.com"
+git config user.name "Your Name"
+echo "base" > base.txt
+git add .
+git commit -m "Initial commit"
+git checkout -b source-branch
+echo "feature 1" > f1.txt
+git add .
+git commit -m "Commit 1 on source-branch"
+echo "feature 2" > f2.txt
+git add .
+git commit -m "Commit 2 on source-branch"
+echo "feature 3" > f3.txt
+git add .
+git commit -m "Commit 3 on source-branch"
+echo "feature 4" > f4.txt
+git add .
+git commit -m "Commit 4 on source-branch"
+git checkout master
+echo "master work" > m.txt
+git add .
+git commit -m "Work on master"
+git log --oneline source-branch
