@@ -1,0 +1,15 @@
+mkdir exp9
+cd exp9
+git init
+git config user.email "you@example.com"
+git config user.name "Your Name"
+echo "Line 1" > app.txt
+git add .
+git commit -m "Initial commit"
+echo "Line 2: login page" >> app.txt
+git add .
+git commit -m "Add login page" -m "Implements the basic login form with validation."
+echo "Line 3: footer" >> app.txt
+git add .
+git commit -m "Add footer"
+git log --oneline
