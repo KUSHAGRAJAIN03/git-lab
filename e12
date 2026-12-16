@@ -1,0 +1,15 @@
+mkdir exp12
+cd exp12
+git init
+git config user.name "Your Name"
+git config user.email "you@example.com"
+echo "good code" > app.txt
+git add .
+git commit -m "Add good code"
+echo "BUGGY code" > buggy.txt
+git add .
+git commit -m "Add buggy feature"
+echo "more good code" > other.txt
+git add .
+git commit -m "Add more good code"
+git log --oneline
