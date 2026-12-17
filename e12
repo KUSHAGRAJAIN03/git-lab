@@ -13,3 +13,6 @@ echo "more good code" > other.txt
 git add .
 git commit -m "Add more good code"
 git log --oneline
+git revert COMMIT-ID --no-edit
+git log --oneline
+ls
